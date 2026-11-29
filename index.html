@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Cold cities — hours a year with heat index above 30 °C</title>
+<link rel="stylesheet" href="lib/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="map"></div>
+<div id="search">
+  <input id="q" type="search" placeholder="Search a place…" autocomplete="off" spellcheck="false">
+  <div id="results"></div>
+</div>
+<div id="legend">
+  <div class="t">Hot hours a year: heat index above 30 °C</div>
+  <div class="s">Average over 2016–2025 · ERA5 hourly · altitude-corrected to 30″ (~1 km)</div>
+  <div class="row"><span class="sw" style="background:#e31a1c"></span><b>More than 866 h</b>&nbsp; hotter than Bangalore</div>
+  <div class="row"><span class="sw" style="background:#fd8d3c"></span><b>433–866 h</b>&nbsp; similar to Bangalore, not worth moving for</div>
+  <div class="row"><span class="sw" style="background:#c6dbef"></span><b>216–433 h</b></div>
+  <div class="row"><span class="sw" style="background:#6baed6"></span><b>108–216 h</b></div>
+  <div class="row"><span class="sw" style="background:#2171b5"></span><b>60–108 h</b></div>
+  <div class="row"><span class="sw" style="background:#08306b"></span><b>60 h or less</b>&nbsp; no AC needed</div>
+  <div class="row"><span class="sw" style="background:#d9d9d9"></span><b>No data</b>&nbsp; oceans, large lakes, Antarctica</div>
+  <div class="f">Bangalore (August Park) = 866 hours a year</div>
+  <div class="n">Each range includes its upper value. Click anywhere for that pixel’s value.</div>
+</div>
+<div id="credit">ERA5 (Copernicus/ECMWF, ARCO-ERA5) · GMTED2010 (USGS) · GSHHG · GeoNames · GDP: Wikipedia, Kummu et al. 2025, World Bank</div>
+<script src="lib/maplibre-gl.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
