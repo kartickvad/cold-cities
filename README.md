@@ -1,6 +1,7 @@
-# Cold cities: hours a year with heat index above 30 °C
+# Cold cities
 
-Interactive map: https://kartickvad.github.io/cold-cities/
+
+# Interactive map: https://kartickvad.github.io/cold-cities/
 
 Each 30″ pixel (about 1 km) shows the average number of hours a year, over 2016–2025, in which the heat index exceeds 30 °C.
 
